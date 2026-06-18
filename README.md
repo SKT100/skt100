@@ -8,7 +8,6 @@
 - 🌱 Currently learning: Core Web Vitals optimization · WebRTC · Framer Motion
 - 👯 Looking to collaborate on: Open-source frontend projects · Creative UI experiments · anything with Three.js or GSAP
 - 💬 Ask me about: React performance · state management · 3D web interfaces · hackathon strategy 😄
-- 🌍 Looking for: Remote Frontend roles — EU / Global
 - ⚡ Fun fact: I've won hackathons at IIT Kharagpur while running on chai and 3am adrenaline ☕
 
 ## 🌐 Socials:
